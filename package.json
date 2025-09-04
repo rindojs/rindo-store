@@ -35,7 +35,7 @@
     "@rindo/core": ">=2.0.0"
   },
   "devDependencies": {
-    "@rindo/core": "^2.16.0",
+    "@rindo/core": "^4.22.3",
     "np": "^7.4.0",
     "prettier": "^2.2.1",
     "rimraf": "^3.0.2",
